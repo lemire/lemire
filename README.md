@@ -1,5 +1,3 @@
-### Hi there 👋
-
 I am a computer science professor at the Université du Québec. :canada:
 
 - :newspaper: I write about software performance weekly [on my blog](https://lemire.me/blog/).
